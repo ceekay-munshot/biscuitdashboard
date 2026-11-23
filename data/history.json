@@ -796,5 +796,23 @@
       "blinkit": 0,
       "zepto": 0
     }
+  },
+  {
+    "ts": "2026-11-23T10:17:25.622Z",
+    "skuCount": 0,
+    "brandsOk": 0,
+    "overall": {
+      "medianPpg": 0,
+      "avgDiscount": 0,
+      "totalReviews": 0,
+      "avgRating": null
+    },
+    "byCompany": {},
+    "byCategory": {},
+    "channels": {
+      "amazon": 0,
+      "blinkit": 0,
+      "zepto": 0
+    }
   }
 ]
