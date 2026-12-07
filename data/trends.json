@@ -1,219 +1,219 @@
 {
   "source": "google-trends-live",
   "geo": "IN",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "timeframe": "last 12 months",
-  "fetchedAt": "2026-11-30T13:00:15.383Z",
+  "fetchedAt": "2026-12-07T12:46:28.927Z",
   "note": "Relative search interest (0–100), NOT sales. Fetched live from Google Trends via SerpApi in CI; any value that could not refresh keeps its last-good and is flagged stale.",
   "brands": {
     "Parle-G": {
       "interest": [
+        55,
+        61,
+        54,
+        41,
+        40,
+        51,
         48,
-        47,
-        56,
-        36,
-        37,
-        43,
-        45,
-        45,
+        51,
+        57,
         50,
-        47,
-        43,
-        41
+        45,
+        45
       ],
-      "latest": 41,
+      "latest": 45,
       "direction": "falling",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Good Day": {
       "interest": [
+        37,
+        35,
         32,
         32,
+        25,
         31,
-        26,
-        26,
-        27,
-        29,
-        32,
+        34,
+        35,
+        34,
         33,
         32,
-        28,
-        25
+        28
       ],
-      "latest": 25,
+      "latest": 28,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Bourbon": {
       "interest": [
-        40,
-        37,
-        34,
-        31,
-        28,
-        30,
+        45,
+        42,
+        33,
+        35,
         32,
-        31,
-        43,
-        39,
-        37,
-        26
+        33,
+        33,
+        38,
+        45,
+        41,
+        38,
+        31
       ],
-      "latest": 26,
+      "latest": 31,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Marie Gold": {
       "interest": [
-        16,
-        18,
-        18,
-        23,
         17,
-        18,
-        18,
+        21,
         20,
-        24,
+        23,
+        19,
         21,
         21,
-        16
+        23,
+        25,
+        21,
+        25,
+        15
       ],
-      "latest": 16,
+      "latest": 15,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "NutriChoice": {
       "interest": [
-        6,
-        7,
-        8,
-        8,
-        9,
         10,
         9,
+        9,
         11,
+        10,
+        10,
+        11,
+        12,
+        10,
+        10,
         9,
-        8,
-        9,
-        2
+        5
       ],
-      "latest": 2,
+      "latest": 5,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Monaco": {
       "interest": [
-        11,
-        13,
-        12,
-        13,
-        12,
-        10,
+        14,
+        15,
         14,
         14,
         13,
-        16,
-        13,
-        11
+        14,
+        15,
+        15,
+        15,
+        17,
+        15,
+        12
       ],
-      "latest": 11,
+      "latest": 12,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Hide & Seek": {
       "interest": [
+        22,
+        23,
+        21,
+        18,
+        18,
+        19,
         20,
         20,
-        20,
-        16,
-        16,
-        16,
-        17,
+        21,
         19,
-        19,
-        16,
-        19,
-        19
+        21,
+        21
       ],
-      "latest": 19,
+      "latest": 21,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "KrackJack": {
       "interest": [
-        4,
-        4,
-        2,
         6,
-        5,
-        6,
+        3,
         4,
-        6,
-        5,
-        5,
+        3,
         7,
+        5,
+        4,
+        8,
+        7,
+        9,
+        4,
         4
       ],
       "latest": 4,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Dark Fantasy": {
       "interest": [
+        23,
         20,
         18,
-        16,
-        13,
-        16,
-        14,
         15,
-        18,
-        23,
         17,
-        19,
-        16
+        16,
+        17,
+        22,
+        27,
+        17,
+        21,
+        19
       ],
-      "latest": 16,
+      "latest": 19,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Mom's Magic": {
       "interest": [
-        2,
-        0,
-        0,
         0,
         0,
         1,
-        2,
+        1,
         0,
         1,
+        1,
+        1,
+        0,
+        6,
         2,
-        3,
-        2
+        1
       ],
-      "latest": 2,
+      "latest": 1,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Sunfeast Marie Light": {
@@ -224,7 +224,7 @@
         0,
         0,
         0,
-        0,
+        1,
         0,
         0,
         0,
@@ -234,49 +234,49 @@
       "latest": 0,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Oreo": {
       "interest": [
-        56,
-        51,
-        59,
+        63,
         54,
-        50,
-        67,
-        84,
+        65,
+        56,
+        55,
+        80,
+        98,
         100,
-        90,
-        72,
+        93,
+        77,
         58,
-        43
+        51
       ],
-      "latest": 43,
+      "latest": 51,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Unibic": {
       "interest": [
+        15,
+        15,
+        12,
+        12,
+        12,
         13,
+        15,
+        11,
         14,
         12,
-        10,
-        11,
-        10,
-        13,
-        13,
-        12,
-        10,
-        12,
-        12
+        14,
+        13
       ],
-      "latest": 12,
+      "latest": 13,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "The Whole Truth": {
@@ -284,7 +284,7 @@
         0,
         0,
         0,
-        0,
+        2,
         0,
         0,
         0,
@@ -297,36 +297,36 @@
       "latest": 0,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     }
   },
   "categories": {
     "Cookies": {
       "interest": [
-        66,
-        59,
-        91,
-        59,
-        61,
-        59,
-        64,
-        73,
+        68,
+        58,
+        89,
+        58,
+        58,
+        57,
+        65,
+        86,
         100,
-        91,
-        56,
-        60
+        76,
+        57,
+        57
       ],
-      "latest": 60,
-      "direction": "flat",
+      "latest": 57,
+      "direction": "falling",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Digestive": {
       "interest": [
         1,
-        0,
+        1,
         1,
         0,
         1,
@@ -341,7 +341,7 @@
       "latest": 0,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Cream": {
@@ -349,7 +349,7 @@
         3,
         3,
         4,
-        3,
+        4,
         4,
         4,
         4,
@@ -362,7 +362,7 @@
       "latest": 3,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Crackers": {
@@ -383,19 +383,19 @@
       "latest": 0,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Rusk": {
       "interest": [
-        8,
-        9,
-        8,
-        8,
-        7,
-        7,
         9,
         9,
+        8,
+        8,
+        6,
+        8,
+        9,
+        10,
         9,
         9,
         8,
@@ -404,7 +404,7 @@
       "latest": 8,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "Wafer": {
@@ -425,54 +425,96 @@
       "latest": 0,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     }
   },
   "attributes": {
     "protein": {
       "interest": [
-        70,
-        41,
-        62,
+        67,
+        51,
         59,
-        69,
-        62,
-        72,
-        70,
-        83,
-        75,
-        70,
-        51
+        73,
+        56,
+        71,
+        67,
+        67,
+        77,
+        80,
+        52,
+        49
       ],
-      "latest": 51,
-      "direction": "rising",
+      "latest": 49,
+      "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "no maida": {
       "interest": [
-        44,
-        28,
-        41,
+        22,
+        33,
+        32,
         47,
-        54,
-        57,
-        65,
+        56,
         59,
+        58,
+        62,
         63,
-        64,
-        51,
-        51
+        66,
+        46,
+        48
       ],
-      "latest": 51,
+      "latest": 48,
       "direction": "rising",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "non-refined sugar": {
+      "interest": [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        3
+      ],
+      "latest": 3,
+      "direction": "flat",
+      "source": "google-trends-live",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
+      "stale": false
+    },
+    "sugar-free": {
+      "interest": [
+        68,
+        59,
+        63,
+        73,
+        84,
+        73,
+        76,
+        100,
+        89,
+        100,
+        76,
+        53
+      ],
+      "latest": 53,
+      "direction": "rising",
+      "source": "google-trends-live",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
+      "stale": false
+    },
+    "no palm oil": {
       "interest": [
         0,
         0,
@@ -485,54 +527,12 @@
         0,
         0,
         0,
-        2
-      ],
-      "latest": 2,
-      "direction": "flat",
-      "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
-      "stale": false
-    },
-    "sugar-free": {
-      "interest": [
-        70,
-        64,
-        65,
-        73,
-        78,
-        83,
-        83,
-        98,
-        100,
-        98,
-        90,
-        56
-      ],
-      "latest": 56,
-      "direction": "rising",
-      "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
-      "stale": false
-    },
-    "no palm oil": {
-      "interest": [
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
-        0,
         1
       ],
       "latest": 1,
       "direction": "flat",
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     }
   },
@@ -541,48 +541,48 @@
       "top": [
         {
           "query": "biscuit price",
-          "value": "66",
-          "extracted": 66
+          "value": "85",
+          "extracted": 85
         },
         {
-          "query": "parle biscuit",
+          "query": "parle",
           "value": "44",
           "extracted": 44
         },
         {
-          "query": "parle",
-          "value": "40",
-          "extracted": 40
-        },
-        {
-          "query": "oreo",
-          "value": "35",
-          "extracted": 35
+          "query": "parle biscuit",
+          "value": "42",
+          "extracted": 42
         },
         {
           "query": "oreo biscuit",
-          "value": "34",
-          "extracted": 34
+          "value": "37",
+          "extracted": 37
+        },
+        {
+          "query": "oreo",
+          "value": "37",
+          "extracted": 37
         },
         {
           "query": "cream biscuit",
-          "value": "31",
-          "extracted": 31
-        },
-        {
-          "query": "biscuit chocolate",
-          "value": "26",
-          "extracted": 26
+          "value": "30",
+          "extracted": 30
         },
         {
           "query": "chocolate",
-          "value": "26",
-          "extracted": 26
+          "value": "27",
+          "extracted": 27
+        },
+        {
+          "query": "biscuit chocolate",
+          "value": "27",
+          "extracted": 27
         },
         {
           "query": "biscuits",
-          "value": "24",
-          "extracted": 24
+          "value": "25",
+          "extracted": 25
         },
         {
           "query": "parle g",
@@ -594,12 +594,12 @@
         {
           "query": "oreo biscuit bts",
           "value": "Breakout",
-          "extracted": 10400
+          "extracted": 7550
         },
         {
           "query": "50 50 cheese biscuit",
-          "value": "+600%",
-          "extracted": 600
+          "value": "+850%",
+          "extracted": 850
         },
         {
           "query": "britannia cheese biscuit",
@@ -613,8 +613,8 @@
         },
         {
           "query": "independence biscuit",
-          "value": "+130%",
-          "extracted": 130
+          "value": "+140%",
+          "extracted": 140
         },
         {
           "query": "google biscuit",
@@ -622,24 +622,9 @@
           "extracted": 120
         },
         {
-          "query": "parle g royale biscuit",
-          "value": "+100%",
-          "extracted": 100
-        },
-        {
           "query": "biscoff",
-          "value": "+100%",
-          "extracted": 100
-        },
-        {
-          "query": "biscoff biscuit",
-          "value": "+90%",
-          "extracted": 90
-        },
-        {
-          "query": "refine tel",
-          "value": "+90%",
-          "extracted": 90
+          "value": "+80%",
+          "extracted": 80
         },
         {
           "query": "papa biscuit",
@@ -647,19 +632,34 @@
           "extracted": 80
         },
         {
-          "query": "biscuit khane se kya hota hai",
+          "query": "biscoff biscuit",
           "value": "+80%",
           "extracted": 80
+        },
+        {
+          "query": "aata biscuit",
+          "value": "+70%",
+          "extracted": 70
+        },
+        {
+          "query": "biscuit khane se kya hota hai",
+          "value": "+70%",
+          "extracted": 70
+        },
+        {
+          "query": "aata",
+          "value": "+70%",
+          "extracted": 70
         }
       ],
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     },
     "cream biscuit": {
       "top": [
         {
-          "query": "biscuit ice cream",
+          "query": "ice cream biscuit",
           "value": "100",
           "extracted": 100
         },
@@ -670,33 +670,23 @@
         },
         {
           "query": "chocolate",
-          "value": "62",
-          "extracted": 62
-        },
-        {
-          "query": "chocolate cream biscuit",
           "value": "61",
           "extracted": 61
         },
         {
           "query": "chocolate biscuit",
-          "value": "61",
-          "extracted": 61
+          "value": "60",
+          "extracted": 60
         },
         {
           "query": "oreo biscuit",
-          "value": "59",
-          "extracted": 59
-        },
-        {
-          "query": "oreo cream biscuit",
           "value": "58",
           "extracted": 58
         },
         {
           "query": "oreo",
-          "value": "58",
-          "extracted": 58
+          "value": "57",
+          "extracted": 57
         },
         {
           "query": "milk biscuit",
@@ -704,50 +694,65 @@
           "extracted": 54
         },
         {
+          "query": "orange biscuit",
+          "value": "44",
+          "extracted": 44
+        },
+        {
           "query": "cream biscuits",
           "value": "41",
           "extracted": 41
+        },
+        {
+          "query": "biscuit cake",
+          "value": "37",
+          "extracted": 37
         }
       ],
       "rising": [
         {
-          "query": "mascarpone cheese",
-          "value": "Breakout",
-          "extracted": 6800
-        },
-        {
-          "query": "hey google",
-          "value": "+700%",
-          "extracted": 700
-        },
-        {
-          "query": "heavy cream",
-          "value": "+300%",
-          "extracted": 300
-        },
-        {
-          "query": "tiramisu biscuit",
+          "query": "hide & seek biscuit",
           "value": "+160%",
           "extracted": 160
         },
         {
-          "query": "hide & seek biscuit",
-          "value": "+100%",
-          "extracted": 100
-        },
-        {
-          "query": "popcorn",
+          "query": "royal cream biscuit",
           "value": "+90%",
           "extracted": 90
         },
         {
-          "query": "creme vs cream",
+          "query": "custard cream biscuit",
+          "value": "+90%",
+          "extracted": 90
+        },
+        {
+          "query": "whipping cream",
+          "value": "+70%",
+          "extracted": 70
+        },
+        {
+          "query": "happy happy biscuit",
+          "value": "+70%",
+          "extracted": 70
+        },
+        {
+          "query": "cream wale biscuit",
+          "value": "+50%",
+          "extracted": 50
+        },
+        {
+          "query": "dream cream biscuit",
+          "value": "+50%",
+          "extracted": 50
+        },
+        {
+          "query": "dream cream",
           "value": "+50%",
           "extracted": 50
         }
       ],
       "source": "google-trends-live",
-      "fetchedAt": "2026-11-30T13:00:15.383Z",
+      "fetchedAt": "2026-12-07T12:46:28.927Z",
       "stale": false
     }
   }
