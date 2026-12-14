@@ -598,10 +598,10 @@ function parseBlinkitPage(markdown, pageUrl, brand, company){
    FIRECRAWL + MAIN
    ============================================================ */
 async function firecrawl(url, key){
-  const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
+  const res = await fetch('https://api.firecrawl.dev/v2/scrape', {
     method:'POST',
     headers:{ Authorization:`Bearer ${key}`, 'Content-Type':'application/json' },
-    body: JSON.stringify({ url, formats:['markdown'], onlyMainContent:false }),
+    body: JSON.stringify({ url, formats:['markdown'], onlyMainContent:false, maxAge:0 }),
     signal: AbortSignal.timeout(60000),
   });
   if (!res.ok){
@@ -620,10 +620,10 @@ async function firecrawl(url, key){
 async function firecrawlScrape(url, key, body){
   let status = 0, json = null;
   try {
-    const res = await fetch('https://api.firecrawl.dev/v1/scrape', {
+    const res = await fetch('https://api.firecrawl.dev/v2/scrape', {
       method:'POST',
       headers:{ Authorization:`Bearer ${key}`, 'Content-Type':'application/json' },
-      body: JSON.stringify({ url, ...body }),
+      body: JSON.stringify({ url, maxAge:0, ...body }),
       signal: AbortSignal.timeout(150000),
     });
     status = res.status;
